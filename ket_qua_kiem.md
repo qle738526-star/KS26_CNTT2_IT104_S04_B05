@@ -14,7 +14,7 @@ Ghi điều bạn đọc được trên máy của mình, không chép từ tài
 | Gửi thử 1, để trống mọi ô: con trỏ dừng ở ô nào | Con trỏ dừng ở ô Họ tên |
 | Gửi thử 2, mật khẩu gõ 7 ký tự: con trỏ dừng ở ô nào | 	Con trỏ dừng ở ô Mật khẩu |
 | Gửi thử 3, điền đủ và đúng: thanh địa chỉ hiện gì sau khi bấm | Địa chỉ chuyển đến /dat-mua, không hiển thị dữ liệu đã nhập |
-| Gửi thử 4, đổi tạm `method` thành `get` rồi gửi như lần 3:	Địa chỉ chứa dữ liệu đã nhập sau dấu ?, có hiển thị mật khẩu |
+| Gửi thử 4, đổi tạm `method` thành `get` rồi gửi như lần 3:|	Địa chỉ chứa dữ liệu đã nhập sau dấu ?, có hiển thị mật khẩu |
 | Ngăn Accessibility: số vùng và tên vai trò từng vùng | 	5 vùng gồm banner, navigation, main, complementary, contentinfo. |
 | Ngăn Accessibility: tên của ô mật khẩu |	Mật khẩu |
 | Chế độ thiết bị 390 px và bề rộng 1280 px: có phải cuộn ngang không |	Không phải cuộn ngang ở cả hai kích thước |
